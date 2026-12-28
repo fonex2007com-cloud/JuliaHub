@@ -141,6 +141,13 @@ discussionButton.addEventListener("click", function() {
     discussionInput.value = "";
 
 });
+// Publish discussion when Enter is pressed
+discussionInput.addEventListener("keydown", function(event) {
+    if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault();
+        discussionButton.click();
+    }
+});
 
 // Display saved discussions
 
@@ -571,6 +578,13 @@ postButton.addEventListener("click", function() {
 
     postInput.value = "";
 
+});
+// Publish post when Enter is pressed
+postInput.addEventListener("keydown", function(event) {
+    if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault();
+        postButton.click();
+    }
 });
 
 
